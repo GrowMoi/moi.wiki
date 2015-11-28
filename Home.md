@@ -1,4 +1,4 @@
 Welcome to the moi wiki!
 
 # Index
-1. Environments
+1. [Environment](Environment)
