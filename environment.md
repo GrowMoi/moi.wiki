@@ -23,3 +23,11 @@ http://moi-integration.herokuapp.com
 `admin@example.com` / `12345678`
 
 ---
+
+# development
+
+aka _c9_
+
+https://ide.c9.io/macool/moi
+
+---
