@@ -3,6 +3,8 @@ our environments
 # production
 http://moi.shiriculapo.com
 
+---
+
 # staging
 http://moi-staging.herokuapp.com
 
