@@ -1,19 +1,19 @@
-# environment
+our environments
 
-## production
+# production
 http://moi.shiriculapo.com
 
-## staging
+# staging
 http://moi-staging.herokuapp.com
 
-### users
+## users
 `admin@example.com` / `12345678`
 
-## integration
+# integration
 
 aka _test_
 
 http://moi-integration.herokuapp.com
 
-### users
+## users
 `admin@example.com` / `12345678`
