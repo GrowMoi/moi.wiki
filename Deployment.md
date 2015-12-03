@@ -15,6 +15,6 @@ ssh-add -L
 
 2. Deploy using capistrano. eg:
 
-```
+  ```
 bundle exec cap production deploy
-```
+  ```
