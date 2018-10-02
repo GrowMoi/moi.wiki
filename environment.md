@@ -1,7 +1,7 @@
 our environments
 
 # production
-http://moi-backend.growmoi.com/
+http://moi-backend.growmoi.com/users/sign_in
 
 ---
 
