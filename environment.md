@@ -1,7 +1,7 @@
 our environments
 
 # production
-http://moi-backend.shiriculapo.com/
+http://moi-backend.growmoi.com/
 
 ---
 
